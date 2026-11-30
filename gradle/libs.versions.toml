@@ -1,5 +1,5 @@
 [versions]
-junit5 = "5.13.4"
+junit5 = "5.14.5"
 assertj = "3.27.7"
 equalsverifier = "4.5.2"
 bytebuddy = "1.18.17-jdk5"

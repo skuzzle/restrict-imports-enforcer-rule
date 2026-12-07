@@ -8,7 +8,7 @@ mavenMax = "3.10.2"
 enforcerMin = "3.2.1"
 enforcerMax = "3.7.0"
 invokerPlugin = "3.10.1"
-spock = "2.4-groovy-4.0"
+spock = "2.5-groovy-4.0"
 groovy = "4.0.32" # version must match the one shipped with gradle
 
 [libraries]
